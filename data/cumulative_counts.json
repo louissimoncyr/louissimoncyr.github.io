@@ -1,5 +1,5 @@
 {
-  "last_completed_month": "2026-10",
+  "last_completed_month": "2026-11",
   "start_year": 2015,
   "years": [
     {
@@ -201,7 +201,8 @@
         362,
         440,
         514,
-        620
+        620,
+        740
       ]
     }
   ]
