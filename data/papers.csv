@@ -10653,8 +10653,13 @@ id,published,title,categories
 2612.00462,2026-11-30,A Poincaré-Birkhoff Theorem for Non-Convex Billiard Tables,math.SG math.DS
 2612.00541,2026-11-30,A symplectic genus 2 surface in an exotic $\mathbb{CP}^2\#2\overline{\mathbb{CP}}^2$ with simply connected complement,math.SG math.GT
 2612.00580,2026-12-01,Diffeomorphisms between Horikawa surfaces on the Noether line,math.GT math.AG math.SG
-2612.00600,2026-12-01,Canonical symplectic forms on Horikawa surfaces,math.SG
+2612.00600,2026-12-01,Canonical symplectic forms on Horikawa surfaces,math.SG math.GT
 2612.02002,2026-12-01,On commutativity of the pair-of-pants product in Floer theory,math.SG math.DS
 2612.02937,2026-12-02,Geometric Microlocal Analysis,math.AP math-ph math.DG math.SG
 2612.03004,2026-12-02,Path Lifting for the Schur-Horn Map,math.SG
 2612.03314,2026-12-02,Invariant Lagrangian tori of class $C^n$ in nearly integrable Hamiltonian systems with $C^{2n}$ perturbations satisfying a Dini condition,math.DS math-ph math.SG
+2612.04754,2026-12-03,"Topological 5d $\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\infty$-n-categories of Knots and Branes",hep-th math.AG math.DG math.GT math.SG
+2612.04852,2026-12-03,Symplectic Configurations on Dolgachev Surfaces and Exotic Four-Manifolds,math.GT math.AG math.SG
+2612.05019,2026-12-03,Maximal torus actions on Gelfand--Zeitlin systems,math.SG
+2612.05395,2026-12-03,Stratified singular symplectic reduction,math.SG
+2612.05876,2026-12-03,Lefschetz fibrations from $5$-manifolds to $3$-manifolds,math.GT math.SG
