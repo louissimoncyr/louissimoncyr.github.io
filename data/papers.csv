@@ -10655,6 +10655,7 @@ id,published,title,categories
 2612.00580,2026-12-01,Diffeomorphisms between Horikawa surfaces on the Noether line,math.GT math.AG math.SG
 2612.00600,2026-12-01,Canonical symplectic forms on Horikawa surfaces,math.SG math.GT
 2612.02002,2026-12-01,On commutativity of the pair-of-pants product in Floer theory,math.SG math.DS
+2612.08136,2026-12-01,A Response Calculus for Finite-Energy Loewner Loops,math.SG math.CV
 2612.02937,2026-12-02,Geometric Microlocal Analysis,math.AP math-ph math.DG math.SG
 2612.03004,2026-12-02,Path Lifting for the Schur-Horn Map,math.SG
 2612.03314,2026-12-02,Invariant Lagrangian tori of class $C^n$ in nearly integrable Hamiltonian systems with $C^{2n}$ perturbations satisfying a Dini condition,math.DS math-ph math.SG
@@ -10665,3 +10666,14 @@ id,published,title,categories
 2612.05876,2026-12-03,Lefschetz fibrations from $5$-manifolds to $3$-manifolds,math.GT math.SG
 2612.06389,2026-12-03,The singular symplectic topology of moduli spaces of pseudoholomorphic curves,math.SG math.DG
 2612.07205,2026-12-04,Homological actions of anti-symplectic involutions on toric del Pezzo surfaces,math.SG
+2612.08548,2026-12-05,A symplectic approach to the Monodromy conjecture for irreducible curve singularities,math.AG math.SG
+2612.08798,2026-12-05,Barrier-Safe Poisson Integrators for Collision Avoidance via Symplectic Realizations,math.NA math-ph math.SG
+2612.08943,2026-12-05,Minimal symplectic atlases of flag manifolds,math.SG
+2612.09443,2026-12-06,Representations of quantum cluster algebras via branes and mirror symmetry,math-ph math.AG math.QA math.RT math.SG
+2612.09574,2026-12-06,Maximally entangled states are non-displaceable in prime-power local dimensions,quant-ph math-ph math.SG
+2612.09782,2026-12-06,Genus localization and geometric rigidity of pseudoholomorphic curves,math.SG
+2612.09892,2026-12-06,Relational Surface Operations and Quantum Sewing in the Poisson Sigma Model,math-ph hep-th math.QA math.SG
+2612.09898,2026-12-06,Gauge Descent for Wrapped Fukaya Categories of Cotangent Presentations,math.AG math-ph math.AT math.SG
+2612.09909,2026-12-06,Hamiltonian diffeomorphisms with one or two fixed points,math.SG math.DG math.DS
+2612.10036,2026-12-06,Reduction and superselection of General Relativity on a null surface with boundary,math-ph gr-qc hep-th math.SG
+2612.10462,2026-12-07,Infinitely many nonisotopic symplectic forms on the four-torus,math.SG math.GT
