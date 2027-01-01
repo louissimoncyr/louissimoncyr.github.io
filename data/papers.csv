@@ -10756,7 +10756,7 @@ id,published,title,categories
 2612.36850,2026-12-22,"Lagrangian Tangles: Floer Theory, Persistence, and Quantitative Invariants",math.SG
 2612.37265,2026-12-22,The Weinstein conjecture for Euler fields in dimension three,math.DS math.AP math.SG
 2612.37689,2026-12-22,Towards a Floer theory for Mars III -- Non-local Floer-Morse index correspondence,math.SG math-ph math.AP math.DS
-2612.38119,2026-12-23,Graded Quantum Cohomology and Lagrangian Branes,math.SG math.AG
+2612.38119,2026-12-23,Graded Quantum Cohomology and Lagrangian Branes,math.SG math.AG math.GT
 2612.38460,2026-12-23,Symplectic quasi-states and quantum localization in Berezin-Toeplitz quantization,math.SG
 2612.38627,2026-12-23,Stratified subspaces as Lagrangian skeleta,math.SG
 2612.38742,2026-12-23,Symplectic reduction and antisymplectic involution,math.SG math.AG
@@ -10792,6 +10792,14 @@ id,published,title,categories
 2612.47493,2026-12-30,Combinatorial ECH of toric domains,math.SG math.GT
 2612.47522,2026-12-30,Morse rigidity and multiplicity of closed geodesics on simply connected Finsler manifolds,math.DG math.DS math.SG
 2612.47862,2026-12-30,Geometric Root System and Vanishing Cycles of the $\tilde{E}_7$ Singularity $x^4+y^4$,math.RT math.AG math.SG
+2612.48586,2026-12-30,Classification and optimal growth of closed characteristics on star-shaped hypersurfaces in $\mathbb{R}^4$,math.DS math.SG
 2612.48602,2026-12-30,Poisson Structures on Spaces of Electrical Networks and Grove Generating Functions,math.SG math-ph
 2612.48774,2026-12-30,Diophantine Local Rigidity for Reeb Flows with Two Simple Orbits,math.DS math.SG
 2612.49067,2026-12-30,An explicit Lie 2-groupoid integrating $\mathbb{S}(\mathfrak{so}(4)^*)$ and Almeida-Molino lifts,math.SG math.DG
+2612.50208,2026-12-31,Singularities of integrable dynamical systems: A survey from a personal perspective,math.DS math.SG
+2612.50324,2026-12-31,Dynamical convexity for real contact manifolds,math.SG
+2612.50378,2026-12-31,Symmetric ratios greater than one for strictly convex hypersurfaces and pinched two-spheres,math.SG math.DG
+2612.50440,2026-12-31,On the six-dimensional connected components of $\operatorname{SU}(2)$-character varieties of Seifert integral homology spheres,math.GT math.SG
+2612.50606,2026-12-31,Tamari lattices as Fukaya categories,math.SG math.CO math.RT
+2612.50720,2026-12-31,On the Non-triviality of the FOP Poincaré Pairing,math.SG
+2612.51089,2026-12-31,Closed-string reconstruction of SYZ mirrors,math.SG math.AG
